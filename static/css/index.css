@@ -1,0 +1,103 @@
+/* Fade Animation Desktop and Mobile */
+
+/* Background */
+.bg-primary {
+    background-color: #2e7d32 !important;
+}
+
+/* Wrapper — dynamic height */
+.topbar-ticker-wrap {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    min-height: 36px;
+    /* ← min-height instead of fixed height */
+    height: auto;
+    /* ← grows with content */
+    display: flex;
+    align-items: center;
+}
+
+/* Item */
+.ticker-item {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* ← wraps naturally, no clipping */
+    gap: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: #ffffff !important;
+    animation: fade-item 9s linear infinite;
+    padding: 6px 12px;
+    /* ← breathing room instead of fixed line-height */
+    line-height: 1.5;
+    /* ← relative line height, not fixed px */
+    white-space: normal;
+    /* ← allow natural wrapping */
+    word-break: break-word;
+    /* ← never clips any character */
+}
+
+.ticker-item:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.ticker-item:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.ticker-item:nth-child(3) {
+    animation-delay: 6s;
+}
+
+@keyframes fade-item {
+    0% {
+        opacity: 0;
+    }
+
+    5% {
+        opacity: 1;
+    }
+
+    28% {
+        opacity: 1;
+    }
+
+    33% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .topbar-ticker-wrap {
+        min-height: 44px;
+        /* ← min-height on mobile too */
+    }
+
+    .ticker-item {
+        font-size: 13px !important;
+        font-weight: 600 !important;
+        padding: 8px 16px;
+        /* ← more padding on mobile */
+        letter-spacing: 0.01em;
+    }
+
+    .py-1 {
+        padding-top: 4px !important;
+        padding-bottom: 4px !important;
+    }
+}
+
+
