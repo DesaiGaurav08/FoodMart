@@ -1,0 +1,175 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return Policy - Kalbadevi Fruit Mart</title>
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Amatic+SC:400,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/open-iconic-bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/animate.css' %}">
+    
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/owl.theme.default.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}">
+
+    <link rel="stylesheet" href="{% static 'css/aos.css' %}">
+
+    <link rel="stylesheet" href="{% static 'css/ionicons.min.css' %}">
+
+    <link rel="stylesheet" href="{% static 'css/bootstrap-datepicker.css' %}">
+    <link rel="stylesheet" href="{% static 'css/jquery.timepicker.css' %}">
+
+    
+    <link rel="stylesheet" href="{% static 'css/flaticon.css' %}">
+    <link rel="stylesheet" href="{% static 'css/icomoon.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+      <link rel="icon" href="{% static 'images/shop_logo.png' %}">
+</head>
+<body>
+    <div class="py-1 bg-primary">
+    	<div class="container">
+    		<div class="row no-gutters d-flex align-items-start align-items-center px-md-0">
+	    		<div class="col-lg-12 d-block">
+		    		<div class="row d-flex">
+		    			<div class="col-md pr-4 d-flex topper align-items-center">
+					    	<div class="icon mr-2 d-flex justify-content-center align-items-center"><span class="icon-phone2"></span></div>
+						    <span class="text">+91 9920401259</span>
+					    </div>
+					    <div class="col-md pr-4 d-flex topper align-items-center">
+					    	<div class="icon mr-2 d-flex justify-content-center align-items-center"><span class="icon-paper-plane"></span></div>
+						    <span class="text">kalbadevifruitmart@gmail.com</span>
+					    </div>
+					    <div class="col-md-5 pr-4 d-flex topper align-items-center text-lg-right">
+						    <span class="text">ASAP delivery</span>
+					    </div>
+				    </div>
+			    </div>
+		    </div>
+		  </div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+	    <div class="container">
+			<a class="navbar-brand" href="{% url 'home' %}"><img src="{% static 'images/shop_logo.png' %}" alt="Shop Logo" class="img-fluid" style="max-height: 40px;"></a>
+	      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav ml-auto">
+	          <li class="nav-item active"><a href="{% url 'home' %}" class="nav-link">Home</a></li>
+	          <li class="nav-item dropdown">
+              <!-- <a class="nav-link dropdown-toggle" href="#" id="dropdown04" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Shop</a> -->
+            </li>
+	          <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">About</a></li>
+	          <li class="nav-item"><a href="{% url 'blog' %}" class="nav-link">Blog</a></li>
+	          <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact</a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+    <div class="bg-gradient-to-r from-gray-50 to-gray-100 min-h-screen py-12">
+        <div class="container mx-auto max-w-5xl px-6">
+            <div class="bg-white rounded-lg shadow-xl p-8">
+                <!-- Header -->
+                <h1 class="text-4xl font-extrabold text-gray-800 text-center mb-10">
+                    <span class="text-[#77b854]">Return & Exchange Policy</span>
+                </h1>
+      
+                <!-- Section: Introduction -->
+                <section class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    <p class="mb-4">
+                        At <span class="font-semibold text-[#77b854]">Kalbadevi Fruit Mart</span> we take pride in delivering fresh and high-quality fruits to our customers. Every order is carefully packed to ensure the best possible quality. However, since fruits are perishable products, we follow a strict no return or exchange policy.
+                    </p>
+                    <!-- <p>By using our services, you agree to the terms outlined in this Privacy Policy.</p> -->
+                </section>
+      
+                <!-- Divider -->
+                <div class="border-b border-gray-300 my-6"></div>
+      
+                <!-- Section: Information We Collect -->
+                <section class="mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                        <span class=" text-white w-8 h-8 flex justify-center items-center rounded-full mr-3">
+                            📦
+                        </span>
+                        No Returns on Perishable Goods
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed">Fruits have a limited shelf life and must be consumed within a few days. If any fruit gets rotten or damaged during delivery, we cannot accept returns as they become unsellable after 4-5 days.</p>
+                </section>
+      
+                <!-- Section: How We Use Information -->
+                <section class="mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                        <span class="bg-[#77b854] text-white w-8 h-8 flex justify-center items-center rounded-full mr-3">
+                            💡
+                        </span>
+                         Our Customer Commitment
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        We value our customers, and if you receive damaged or spoiled fruits, we will compensate you in your next order by providing the same quantity of fruit free of cost.
+                    </p>
+                    
+                </section>
+                <section class="mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                        <span class=" text-white w-8 h-8 flex justify-center items-center rounded-full mr-3">
+                            📌
+                        </span>
+                         How to Claim Compensation?
+                    </h2>
+                    <ul class="list-inside list-disc text-gray-600 pl-4 space-y-2">
+                        <li> ✔ Send clear pictures of the damaged or spoiled fruit to our WhatsApp number: 9920401259.</li>
+                        <li> ✔ The compensation will be added to your next order.</li>
+                        <li> ✔ The replacement will match the quantity of damaged fruits received in the previous order.</li>
+                    </ul>
+                      
+                </section>
+                <section class="mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                        <span class=" text-white w-8 h-8 flex justify-center items-center rounded-full mr-3">
+                            🔖
+                        </span>
+                         Important Notes
+                    </h2>
+                    <ul class="list-inside list-disc text-gray-600 pl-4 space-y-2">
+                        <li>Compensation is only applicable for visibly damaged or spoiled fruits received at the time of delivery.</li>
+                        <li>No refunds or exchanges will be provided. Compensation is only in the form of replacement in the next order.</li>
+                        <li>Claims must be made within 24 hours of receiving the order to be eligible for compensation.</li>
+                    </ul> 
+                </section>
+                <section class="mb-8">
+                    <p class="text-gray-600 leading-relaxed">
+                        At Kalbadevi Fruit Mart, we are committed to providing the best service and freshest fruits while ensuring customer satisfaction. <br> 📍 For any concerns, feel free to contact us!
+                    </p>
+                    <p></p>
+                </section>
+                
+      
+               
+            </div>
+        </div>
+      </div>
+      <script src="{% static 'js/jquery.min.js' %}"></script>
+      <script src="{% static 'js/jquery-migrate-3.0.1.min.js' %}"></script>
+      <script src="{% static 'js/popper.min.js' %}"></script>
+      <script src="{% static 'js/bootstrap.min.js' %}"></script>
+      <script src="{% static 'js/jquery.easing.1.3.js' %}"></script>
+      <script src="{% static 'js/jquery.waypoints.min.js' %}"></script>
+      <script src="{% static 'js/jquery.stellar.min.js' %}"></script>
+      <script src="{% static 'js/owl.carousel.min.js' %}"></script>
+      <script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+      <script src="{% static 'js/aos.js' %}"></script>
+      <script src="{% static 'js/jquery.animateNumber.min.js' %}"></script>
+      <script src="{% static 'js/bootstrap-datepicker.js' %}"></script>
+      <script src="{% static 'js/scrollax.min.js' %}"></scri  <script src="{% static 'js/jquery.animateNumber.min.js' %}"></script>
+  <script src="{% static 'js/bootstrap-datepicker.js' %}"></script>
+  <script src="{% static 'js/scrollax.min.js' %}"></script>
+  <script src="{% static 'js/main.js' %}"></script>
+
+</body>
+</html>

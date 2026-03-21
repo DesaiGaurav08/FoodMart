@@ -1,0 +1,605 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Blog - Kalbadevi Fruit Mart</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Amatic+SC:400,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="{% static 'css/open-iconic-bootstrap.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/animate.css' %}" />
+
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/owl.theme.default.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}" />
+
+    <link rel="stylesheet" href="{% static 'css/aos.css' %}" />
+
+    <link rel="stylesheet" href="{% static 'css/ionicons.min.css' %}" />
+
+    <link rel="stylesheet" href="{% static 'css/bootstrap-datepicker.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/jquery.timepicker.css' %}" />
+
+    <link rel="stylesheet" href="{% static 'css/flaticon.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/icomoon.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+    <link rel="icon" href="{% static 'images/shop_logo.png' %}">
+</head>
+  <body class="goto-here">
+    <div class="py-1 bg-primary">
+      <div class="container">
+        <div
+          class="row no-gutters d-flex align-items-start align-items-center px-md-0"
+        >
+          <div class="col-lg-12 d-block">
+            <div class="row d-flex">
+              <div class="col-md pr-4 d-flex topper align-items-center">
+                <div
+                  class="icon mr-2 d-flex justify-content-center align-items-center"
+                >
+                  <span class="icon-phone2"></span>
+                </div>
+                <span class="text">+91 9920401259</span>
+              </div>
+              <div class="col-md pr-4 d-flex topper align-items-center">
+                <div
+                  class="icon mr-2 d-flex justify-content-center align-items-center"
+                >
+                  <span class="icon-paper-plane"></span>
+                </div>
+                <span class="text">kalbadevifruitmart@gmail.com</span>
+              </div>
+              <div
+                class="col-md-5 pr-4 d-flex topper align-items-center text-lg-right"
+              >
+                <span class="text">ASAP delivery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light"
+      id="ftco-navbar"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="{% url 'home' %}"><img src="{% static 'images/shop_logo.png' %}" alt="Shop Logo" class="img-fluid" style="max-height: 40px;"></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#ftco-nav"
+          aria-controls="ftco-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="oi oi-menu"></span> Menu
+        </button>
+
+        <div class="collapse navbar-collapse" id="ftco-nav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a href="{% url 'home' %}" class="nav-link">Home</a>
+            </li>
+            <!-- <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="dropdown04"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Shop</a
+              > -->
+              <div class="dropdown-menu" aria-labelledby="dropdown04">
+                <!-- <a class="dropdown-item" href="#">Shop</a> -->
+                <a class="dropdown-item" href="#">Wishlist</a>
+                <a class="dropdown-item" href="#">Single Product</a>
+                <a class="dropdown-item" href="#">Checkout</a>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'about' %}" class="nav-link">About</a>
+            </li>
+            <li class="nav-item active">
+              <a href="{% url 'blog' %}" class="nav-link">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a href="{% url 'contact' %}" class="nav-link">Contact</a>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- END nav -->
+
+    <div
+      class="hero-wrap hero-bread"
+      style="background-image: url('{% static 'images/mango_carret.jpg' %}')"
+    >
+      <div class="container">
+        <div
+          class="row no-gutters slider-text align-items-center justify-content-center"
+        >
+          <div class="col-md-9 ftco-animate text-center">
+            <p class="breadcrumbs">
+              <span class="mr-2"><a href="{% url 'home' %}">Home</a></span>
+              <span></span>
+            </p>
+            <h1 class="mb-0 bread">4th Blog</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="ftco-section ftco-degree-bg">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 ftco-animate">
+            <h2>The Incredible Health Benefits of Eating Mangoes</h2>
+            <p>
+              &nbsp &nbsp &ensp;Mangoes, often called the <span style="font-weight: bold;">"King of Fruits,"</span> are not just delicious but also packed with nutrients that provide numerous health benefits. Whether you enjoy them fresh, in smoothies, or as part of a salad, mangoes can be a game-changer for your well-being. Let’s explore the top health benefits of eating mangoes and why you should make them a part of your daily diet.
+                <br>
+            </p>
+            
+            <p>
+              <img src="{% static 'images/Health_benefits.jpg' %}" alt="" class="img-fluid" />
+            </p>
+            <h4 style="font-family:Verdana, Geneva, Tahoma, sans-serif">1. Improves Digestion</h4>
+            <p>
+                If you struggle with digestive issues, mangoes can be your natural remedy. Mangoes contain fiber and digestive enzymes, such as amylases, which help break down carbohydrates and support healthy digestion. The high fiber content in mangoes aids in preventing constipation and promoting smooth bowel movements. Regular consumption of mangoes can help maintain gut health and improve nutrient absorption, ensuring your digestive system functions optimally.
+            </p>
+            <h4 style="font-family:Verdana, Geneva, Tahoma, sans-serif">2. Boosts Immunity</h4>
+            <p>
+                Did you know that mangoes are loaded with vitamin C and vitamin A, which are essential for a strong immune system? Just one cup of mango provides nearly 70% of the daily recommended intake of vitamin C, helping your body fight infections, colds, and flu. The antioxidants in mangoes, such as beta-carotene, help neutralize free radicals and reduce inflammation, keeping your immune system robust and resilient.
+            </p>
+            <h4 style="font-family:Verdana, Geneva, Tahoma, sans-serif">3. Promotes Eye Health</h4>
+            <p>
+                Your eyesight can significantly benefit from mango consumption. Mangoes are rich in vitamin A, lutein, and zeaxanthin, which protect the eyes from harmful blue light exposure and oxidative stress. Vitamin A deficiency can lead to night blindness and dry eyes, but adding mangoes to your diet can help maintain sharp vision and overall eye health.
+            </p>
+            <h4 style="font-family:Verdana, Geneva, Tahoma, sans-serif">4. Improves Skin Health</h4>
+            <p>
+                Want glowing, youthful skin? Mangoes are your natural beauty booster! Packed with vitamins C, A, and E, mangoes help in collagen production, keeping your skin firm and wrinkle-free. The antioxidants in mangoes protect your skin from UV damage and reduce signs of aging. Additionally, the high water content keeps your skin hydrated and radiant, making mangoes a must-have for a healthy skincare routine.
+            </p>
+           
+            <hr>
+            <h4 style="font-family:Verdana, Geneva, Tahoma, sans-serif">Additional Benefits of Eating Mangoes</h4>
+            <p>
+                
+                * <span style="font-weight: bold;">Aids in Weight Management:</span> Despite their natural sweetness, mangoes can help control weight when eaten in moderation. Their fiber content keeps you full for longer, reducing unnecessary snacking. <br>
+                * <span style="font-weight: bold;">Supports Heart Health:</span> Mangoes contain magnesium and potassium, which help regulate blood pressure and promote cardiovascular health. <br>
+                * <span style="font-weight: bold;">Enhances Brain Function:</span> The presence of vitamin B6 in mangoes supports brain development, improves mood, and helps in cognitive functions.
+            </p>
+            <hr>
+            <h4 style="font-family:Verdana, Geneva, Tahoma, sans-serif">Final Thoughts: Why You Should Eat Mangoes Regularly</h4>
+            <p>
+                Mangoes are more than just a tropical delight – they are a powerhouse of essential nutrients that promote overall health. From aiding digestion and boosting immunity to enhancing vision and improving skin health, mangoes offer a wide range of benefits that make them a must-have in your diet.  <br>
+            </p>
+            <p>
+                So, the next time you’re craving something sweet, grab a mango and enjoy its delicious taste along with its incredible health benefits!
+            </p>
+            <p>
+                Start your mango journey today and experience the magic of this superfruit!
+            </p>
+            
+
+            <div class="tag-widget post-tag-container mb-5 mt-5">
+              <div class="tagcloud">
+                <a href="#" class="tag-cloud-link">Life</a>
+                <a href="#" class="tag-cloud-link">Sport</a>
+                <a href="#" class="tag-cloud-link">Tech</a>
+                <a href="#" class="tag-cloud-link">Travel</a>
+              </div>
+            </div>
+
+            <!-- <div class="about-author d-flex p-4 bg-light">
+              <div class="bio align-self-md-center mr-4">
+                <img
+                  src="{% static 'images/person_1.jpg' %}"
+                  alt="Image placeholder"
+                  class="img-fluid mb-4"
+                />
+              </div>
+              <div class="desc align-self-md-center">
+                <h3>Lance Smith</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Ducimus itaque, autem necessitatibus voluptate quod mollitia
+                  delectus aut, sunt placeat nam vero culpa sapiente consectetur
+                  similique, inventore eos fugit cupiditate numquam!
+                </p>
+              </div>
+            </div> -->
+
+            <div class="pt-5 mt-5">
+              <!-- <h3 class="mb-5">6 Comments</h3> -->
+              <!-- <ul class="comment-list">
+                <li class="comment">
+                  <div class="vcard bio">
+                    <img src="{% static 'images/person_1.jpg' %}" alt="Image placeholder" />
+                  </div>
+                  <div class="comment-body">
+                    <h3>John Doe</h3>
+                    <div class="meta">June 27, 2018 at 2:21pm</div>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                      Pariatur quidem laborum necessitatibus, ipsam impedit
+                      vitae autem, eum officia, fugiat saepe enim sapiente iste
+                      iure! Quam voluptas earum impedit necessitatibus, nihil?
+                    </p>
+                    <p><a href="#" class="reply">Reply</a></p>
+                  </div>
+                </li>
+
+                <li class="comment">
+                  <div class="vcard bio">
+                    <img src="{% static 'images/person_1.jpg' %}" alt="Image placeholder" />
+                  </div>
+                  <div class="comment-body">
+                    <h3>John Doe</h3>
+                    <div class="meta">June 27, 2018 at 2:21pm</div>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                      Pariatur quidem laborum necessitatibus, ipsam impedit
+                      vitae autem, eum officia, fugiat saepe enim sapiente iste
+                      iure! Quam voluptas earum impedit necessitatibus, nihil?
+                    </p>
+                    <p><a href="#" class="reply">Reply</a></p>
+                  </div>
+
+                  <ul class="children">
+                    <li class="comment">
+                      <div class="vcard bio">
+                        <img
+                          src="{% static 'images/person_1.jpg' %}"
+                          alt="Image placeholder"
+                        />
+                      </div>
+                      <div class="comment-body">
+                        <h3>John Doe</h3>
+                        <div class="meta">June 27, 2018 at 2:21pm</div>
+                        <p>
+                          Lorem ipsum dolor sit amet, consectetur adipisicing
+                          elit. Pariatur quidem laborum necessitatibus, ipsam
+                          impedit vitae autem, eum officia, fugiat saepe enim
+                          sapiente iste iure! Quam voluptas earum impedit
+                          necessitatibus, nihil?
+                        </p>
+                        <p><a href="#" class="reply">Reply</a></p>
+                      </div>
+
+                      <ul class="children">
+                        <li class="comment">
+                          <div class="vcard bio">
+                            <img
+                              src="{% static 'images/person_1.jpg' %}"
+                              alt="Image placeholder"
+                            />
+                          </div>
+                          <div class="comment-body">
+                            <h3>John Doe</h3>
+                            <div class="meta">June 27, 2018 at 2:21pm</div>
+                            <p>
+                              Lorem ipsum dolor sit amet, consectetur
+                              adipisicing elit. Pariatur quidem laborum
+                              necessitatibus, ipsam impedit vitae autem, eum
+                              officia, fugiat saepe enim sapiente iste iure!
+                              Quam voluptas earum impedit necessitatibus, nihil?
+                            </p>
+                            <p><a href="#" class="reply">Reply</a></p>
+                          </div>
+
+                          <ul class="children">
+                            <li class="comment">
+                              <div class="vcard bio">
+                                <img
+                                  src="{% static 'images/person_1.jpg' %}"
+                                  alt="Image placeholder"
+                                />
+                              </div>
+                              <div class="comment-body">
+                                <h3>John Doe</h3>
+                                <div class="meta">June 27, 2018 at 2:21pm</div>
+                                <p>
+                                  Lorem ipsum dolor sit amet, consectetur
+                                  adipisicing elit. Pariatur quidem laborum
+                                  necessitatibus, ipsam impedit vitae autem, eum
+                                  officia, fugiat saepe enim sapiente iste iure!
+                                  Quam voluptas earum impedit necessitatibus,
+                                  nihil?
+                                </p>
+                                <p><a href="#" class="reply">Reply</a></p>
+                              </div>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+
+                <li class="comment">
+                  <div class="vcard bio">
+                    <img src="{% static 'images/person_1.jpg' %}" alt="Image placeholder" />
+                  </div>
+                  <div class="comment-body">
+                    <h3>John Doe</h3>
+                    <div class="meta">June 27, 2018 at 2:21pm</div>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                      Pariatur quidem laborum necessitatibus, ipsam impedit
+                      vitae autem, eum officia, fugiat saepe enim sapiente iste
+                      iure! Quam voluptas earum impedit necessitatibus, nihil?
+                    </p>
+                    <p><a href="#" class="reply">Reply</a></p>
+                  </div>
+                </li>
+              </ul> -->
+              <!-- END comment-list -->
+
+              <div class="comment-form-wrap pt-5">
+                <h3 class="mb-5">Leave a comment</h3>
+                <form action="#" class="p-5 bg-light">
+                  <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" class="form-control" id="name" />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" class="form-control" id="email" />
+                  </div>
+                  <div class="form-group">
+                    <label for="website">Website</label>
+                    <input type="url" class="form-control" id="website" />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea
+                      name=""
+                      id="message"
+                      cols="30"
+                      rows="10"
+                      class="form-control"
+                    ></textarea>
+                  </div>
+                  <div class="form-group">
+                    <input
+                      type="submit"
+                      value="Post Comment"
+                      class="btn py-3 px-4 btn-primary"
+                    />
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+          <!-- .col-md-8 -->
+          <div class="col-lg-4 sidebar ftco-animate">
+            <div class="sidebar-box">
+              <form action="#" class="search-form">
+                <div class="form-group">
+                  <!-- <span class="icon ion-ios-search"></span>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Search..."
+                  /> -->
+                </div>
+              </form>
+            </div>
+            <div class="sidebar-box ftco-animate">
+              <h3 class="heading">Categories</h3>
+              <ul class="categories">
+                <li>
+                  <a href="#">Vegetables <span>(0)</span></a>
+                </li>
+                <li>
+                  <a href="#">Fruits <span>(1)</span></a>
+                </li>
+                <li>
+                  <a href="#">Juice <span>(0)</span></a>
+                </li>
+                <li>
+                  <a href="#">Dries <span>(0)</span></a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="sidebar-box ftco-animate">
+              <h3 class="heading">Recent Blog</h3>
+              <div class="block-21 mb-4 d-flex">
+                <a class="blog-img mr-4" style="background-image: url('{% static 'images/satyanarayan_chaurasiya.jpg' %}');"></a>
+                <div class="text">
+                  <h3 class="heading-1"><a href="#">Our Story: How It All Began</a></h3>
+                  <div class="meta">
+                    <div><a href="#"><span class="icon-calendar"></span> April 09, 2019</a></div>
+                    <div><a href="#"><span class="icon-person"></span> Admin</a></div>
+                    <div><a href="#"><span class="icon-chat"></span> 19</a></div>
+                  </div>
+                </div>
+              </div>
+              <div class="block-21 mb-4 d-flex">
+                <a class="blog-img mr-4" style="background-image: url('{% static 'images/farm_mangoes.jpg' %}');"></a>
+                <div class="text">
+                  <h3 class="heading-1"><a href="#">From Farm to Your Home: The Mango Journey</a></h3>
+                  <div class="meta">
+                    <div><a href="#"><span class="icon-calendar"></span> April 09, 2019</a></div>
+                    <div><a href="#"><span class="icon-person"></span> Admin</a></div>
+                    <div><a href="#"><span class="icon-chat"></span> 19</a></div>
+                  </div>
+                </div>
+              </div>
+              <div class="block-21 mb-4 d-flex">
+                <a class="blog-img mr-4" style="background-image: url('{% static 'images/mango_map2.jpg' %}');"></a>
+                <div class="text">
+                  <h3 class="heading-1"><a href="#">Mango Map of India – Exploring the King of Fruits Across States</a></h3>
+                  <div class="meta">
+                    <div><a href="#"><span class="icon-calendar"></span> April 09, 2019</a></div>
+                    <div><a href="#"><span class="icon-person"></span> Admin</a></div>
+                    <div><a href="#"><span class="icon-chat"></span> 19</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sidebar-box ftco-animate">
+              <h3 class="heading">Tag Cloud</h3>
+              <div class="tagcloud">
+                <a href="#" class="tag-cloud-link">fruits</a>
+                <a href="#" class="tag-cloud-link">alphanso</a>
+                <a href="#" class="tag-cloud-link">mango</a>
+                <a href="#" class="tag-cloud-link">cherry</a>
+                <a href="#" class="tag-cloud-link">strawberry</a>
+                <a href="#" class="tag-cloud-link">avocado</a>
+              </div>
+            </div>
+
+            <div class="sidebar-box ftco-animate">
+              <!-- <h3 class="heading">Paragraph</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Ducimus itaque, autem necessitatibus voluptate quod mollitia
+                delectus aut, sunt placeat nam vero culpa sapiente consectetur
+                similique, inventore eos fugit cupiditate numquam!
+              </p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- .section -->
+
+    <footer class="ftco-footer ftco-section">
+      <div class="container">
+      	<div class="row">
+      		<div class="mouse">
+						<a href="#" class="mouse-icon">
+							<div class="mouse-wheel"><span class="ion-ios-arrow-up"></span></div>
+						</a>
+					</div>
+      	</div>
+        <div class="row mb-5">
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">kalbadevifruitmart</h2>
+              <p>Serving fresh, high-quality fruits for over 25 years. Get the best Alphonso mangoes & seasonal fruits with pan-India delivery. 📍 Kalbadevi, Mumbai 🥭🍎🚚</p>
+              <ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
+                <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+                <li class="ftco-animate"><a href="https://www.facebook.com/profile.php?id=61572463905673" target="_blank"><span class="icon-facebook"></span></a></li>
+                <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4 ml-md-5">
+              <h2 class="ftco-heading-2">Menu</h2>
+              <ul class="list-unstyled">
+                <li><a href="{% url 'about' %}" class="py-2 d-block">About</a></li>
+                <li><a href="{% url 'blog' %}" class="py-2 d-block">Blog</a></li>
+                <li><a href="{% url 'contact' %}" class="py-2 d-block">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4">
+             <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">Help</h2>
+              <div class="d-flex">
+	              <ul class="list-unstyled mr-l-5 pr-l-3 mr-4">
+	                <li><a href="{% url 'shipment' %}" class="py-2 d-block">Shipping Information</a></li>
+	                <li><a href="{% url 'return' %}" class="py-2 d-block">Returns &amp; Exchange</a></li>
+	                <li><a href="{% url 'conditions' %}" class="py-2 d-block">Terms &amp; Conditions</a></li>
+	                <li><a href="{% url 'privacy' %}" class="py-2 d-block">Privacy Policy</a></li>
+	              </ul>
+	              <!-- <ul class="list-unstyled">
+	                <li><a href="#" class="py-2 d-block">FAQs</a></li>
+	                <li><a href="#" class="py-2 d-block">Contact</a></li>
+	              </ul> -->
+	            </div>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="ftco-footer-widget mb-4">
+            	<h2 class="ftco-heading-2">Have a Questions?</h2>
+            	<div class="block-23 mb-3">
+	              <ul>
+	                <li><span class="icon icon-map-marker"></span><span class="text">shop no 374, Kalbadevi Road, Marine Lines East, Chira Bazaar, Kalbadevi, Mumbai, Maharashtra 400002</span></li><br>
+	                <li><a href="#"><span class="icon icon-phone"></span><span class="text">+91 9920401259</span></a></li>
+	                <li><a href="#"><span class="icon icon-envelope"></span><span class="text">kalbadevifruitmart@gmail.com</span></a></li>
+	              </ul>
+	            </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12 text-center">
+
+            <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+						  Copyright &copy;{% now "Y" %} All rights reserved | Made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://www.linkedin.com/in/sourabh-chaurasiya-4209561b3/" target="_blank">Sourabh Chaurasiya</a>
+						  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+						</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- loader -->
+    <div id="ftco-loader" class="show fullscreen">
+      <svg class="circular" width="48px" height="48px">
+        <circle
+          class="path-bg"
+          cx="24"
+          cy="24"
+          r="22"
+          fill="none"
+          stroke-width="4"
+          stroke="#eeeeee"
+        />
+        <circle
+          class="path"
+          cx="24"
+          cy="24"
+          r="22"
+          fill="none"
+          stroke-width="4"
+          stroke-miterlimit="10"
+          stroke="#F96D00"
+        />
+      </svg>
+    </div>
+
+    <script src="{% static 'js/jquery.min.js' %}"></script>
+    <script src="{% static 'js/jquery-migrate-3.0.1.min.js' %}"></script>
+    <script src="{% static 'js/popper.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+    <script src="{% static 'js/jquery.easing.1.3.js' %}"></script>
+    <script src="{% static 'js/jquery.waypoints.min.js' %}"></script>
+    <script src="{% static 'js/jquery.stellar.min.js' %}"></script>
+    <script src="{% static 'js/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+    <script src="{% static 'js/aos.js' %}"></script>
+    <script src="{% static 'js/jquery.animateNumber.min.js' %}"><  <script src="{% static 'js/jquery.animateNumber.min.js' %}"></script>
+  <script src="{% static 'js/bootstrap-datepicker.js' %}"></script>
+  <script src="{% static 'js/scrollax.min.js' %}"></script>
+  <script src="{% static 'js/main.js' %}"></script>
+
+</body>
+</html>
