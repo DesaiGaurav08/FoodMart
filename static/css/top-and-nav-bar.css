@@ -1,0 +1,214 @@
+/* Fade Animation Desktop and Mobile */
+
+/* Background */
+.bg-primary {
+    background-color: #2e7d32 !important;
+}
+
+/* Wrapper — dynamic height */
+.topbar-ticker-wrap {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    min-height: 36px;
+    /* ← min-height instead of fixed height */
+    height: auto;
+    /* ← grows with content */
+    display: flex;
+    align-items: center;
+}
+
+/* Item */
+.ticker-item {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* ← wraps naturally, no clipping */
+    gap: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: #ffffff !important;
+    animation: fade-item 9s linear infinite;
+    padding: 6px 12px;
+    /* ← breathing room instead of fixed line-height */
+    line-height: 1.5;
+    /* ← relative line height, not fixed px */
+    white-space: normal;
+    /* ← allow natural wrapping */
+    word-break: break-word;
+    /* ← never clips any character */
+}
+
+.ticker-item:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.ticker-item:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.ticker-item:nth-child(3) {
+    animation-delay: 6s;
+}
+
+@keyframes fade-item {
+    0% {
+        opacity: 0;
+    }
+
+    5% {
+        opacity: 1;
+    }
+
+    28% {
+        opacity: 1;
+    }
+
+    33% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .topbar-ticker-wrap {
+        min-height: 44px;
+        /* ← min-height on mobile too */
+    }
+
+    .ticker-item {
+        font-size: 13px !important;
+        font-weight: 600 !important;
+        padding: 8px 16px;
+        /* ← more padding on mobile */
+        letter-spacing: 0.01em;
+    }
+
+    .py-1 {
+        padding-top: 4px !important;
+        padding-bottom: 4px !important;
+    }
+}
+
+
+/* Navigation Bar */
+/* ── Navbar position relative for dropdown to work ── */
+.ftco_navbar {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e8e8e8 !important;
+    position: relative;
+    z-index: 1000;
+}
+
+/* ── Logo ── */
+.ftco_navbar .navbar-brand img {
+    max-height: 40px;
+}
+
+/* ── Hamburger ── */
+.ftco_navbar .navbar-toggler {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    border: none !important;
+    background: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+    padding: 10px 8px;
+    cursor: pointer;
+    min-width: 40px;
+    min-height: 40px;
+}
+
+.ftco_navbar .navbar-toggler:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* ── Floating menu — small width, aligned right ── */
+.ftco_navbar .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: auto;
+    width: 260px;
+    z-index: 999;
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+    padding: 8px 0;
+    margin-top: 8px;
+}
+
+/* ── Nav Links ── */
+.ftco-navbar-light .navbar-nav>.nav-item>.nav-link {
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    padding: 11px 20px !important;
+    color: #444444 !important;
+    border-bottom: 1px solid #f0f0f0;
+    border-radius: 0;
+    transition: none;
+    /* ← removed */
+}
+
+/* ── No hover on nav links ── */
+.ftco-navbar-light .navbar-nav>.nav-item>.nav-link:hover {
+    background: none !important;
+    color: #444444 !important;
+    /* ← no change on hover */
+}
+
+.ftco_navbar .navbar-collapse .nav-item:last-child .nav-link {
+    border-bottom: none;
+}
+
+/* ── Active Link ── */
+.ftco-navbar-light .navbar-nav>.nav-item.active>.nav-link {
+    color: #2e7d32 !important;
+    border-left: 3px solid #2e7d32;
+    background: #f9f9f9 !important;
+}
+
+/* ── Dropdown ── */
+.ftco_navbar .dropdown-menu {
+    position: static !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    margin-top: 0;
+    background: #fafafa;
+    width: 100%;
+}
+
+.ftco_navbar .dropdown-item {
+    font-size: 14px !important;
+    font-weight: 500;
+    padding: 10px 32px;
+    color: #555555 !important;
+    border-bottom: 1px solid #f0f0f0;
+    transition: none;
+    /* ← removed */
+}
+
+.ftco_navbar .dropdown-item:last-child {
+    border-bottom: none;
+}
+
+/* ── No hover on dropdown items ── */
+.ftco_navbar .dropdown-item:hover {
+    background: none !important;
+    color: #555555 !important;
+    /* ← no change on hover */
+}
