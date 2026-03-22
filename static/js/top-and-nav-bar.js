@@ -1,31 +1,26 @@
-document.addEventListener('DOMContentLoaded', function () {
+window.addEventListener('load', function () {
+    var drawer = document.getElementById('kfm2Drawer');
+    var overlay = document.getElementById('kfm2Overlay');
+    var openBtn = document.getElementById('kfm2OpenBtn');
+    var closeBtn = document.getElementById('kfm2CloseBtn');
 
-    // ── Hamburger 3 lines ──
-    document.querySelectorAll('.navbar-toggler').forEach(function (btn) {
-        btn.innerHTML = `
-            <span style="display:block;width:24px;height:2px;background:#888888;border-radius:2px;margin-bottom:6px;"></span>
-            <span style="display:block;width:24px;height:2px;background:#888888;border-radius:2px;margin-bottom:6px;"></span>
-            <span style="display:block;width:24px;height:2px;background:#888888;border-radius:2px;"></span>
-        `;
+    function openDrawer() {
+        drawer.style.left = '0px';
+        overlay.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+        drawer.style.left = '-290px';
+        overlay.style.display = 'none';
+        document.body.style.overflow = '';
+    }
+
+    if (openBtn) openBtn.addEventListener('click', openDrawer);
+    if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+    if (overlay) overlay.addEventListener('click', closeDrawer);
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeDrawer();
     });
-
-    // ── Prevent menu closing when clicking Shop dropdown ──
-    var dropdowns = document.querySelectorAll('.ftco_navbar .dropdown');
-    dropdowns.forEach(function (dropdown) {
-        dropdown.addEventListener('click', function (e) {
-            e.stopPropagation();
-        });
-    });
-
-    // ── Close menu when clicking outside navbar ──
-    document.addEventListener('click', function (e) {
-        var navbar = document.getElementById('ftco-navbar');
-        var navCollapse = document.getElementById('ftco-nav');
-        if (!navbar.contains(e.target)) {
-            if (navCollapse.classList.contains('show')) {
-                navCollapse.classList.remove('show');
-            }
-        }
-    });
-
 });
