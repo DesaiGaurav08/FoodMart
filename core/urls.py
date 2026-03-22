@@ -14,4 +14,5 @@ urlpatterns = [
     path('conditions/', views.conditions_page, name='conditions'),
     path('wishlist/',  views.wishlist_page,  name='wishlist'),
     path('product/',   views.product_single, name='product_single'),
+    path('cart/',   views.cart_page, name='cart')
 ]

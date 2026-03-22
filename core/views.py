@@ -30,3 +30,6 @@ def wishlist_page(request):
 
 def product_single(request):
     return render(request, 'product-single.html')
+
+def cart_page(request):
+    return render(request, 'cart.html')
